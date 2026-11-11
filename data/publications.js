@@ -148,15 +148,50 @@ window.NEURASEC_PUBLICATIONS = [
     venue: MCETS_2026.venue, details: MCETS_2026.details,
     keywords: ['Red Teaming', 'Autonomous Agents', 'Penetration Testing', 'AI Safety']
   },
-
-  /* ───────────── Under Review ───────────── */
   {
     id: 'dyslexia-handwriting-2026',
     title: 'Benchmark Saturation in Synthetic Dyslexia Handwriting Detection: A Seven-Detector Dual-Domain Evaluation With Intrinsic and EigenCAM Explainability',
     authors: ['Javeria Iqbal', 'Hassan Ahmed', 'Hanzla Iqbal', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Akhlaqur Rahman', 'Mostafa Kamalpour'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
     keywords: ['Dyslexia', 'Handwriting Analysis', 'Object Detection', 'Explainability', 'EigenCAM']
   },
+  {
+    id: 'iot-malware-leakage-2026',
+    title: 'Leakage-Controlled Dynamic Analysis for Cross-Architecture IoT Malware Detection',
+    authors: ['Arooj Fatima', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Akhlaqur Rahman'],
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
+    keywords: ['IoT Malware', 'Dynamic Analysis', 'Data Leakage', 'Cybersecurity']
+  },
+  {
+    id: 'milk10k-skin-lesion-2026',
+    title: 'Multimodal Fusion of Paired Clinical and Dermoscopic Images for Long-Tailed Skin Lesion Classification on MILK10k',
+    authors: ['Bisma Ali', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Thanh Thi Nguyen'],
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
+    keywords: ['Skin Lesions', 'Multimodal Fusion', 'Dermoscopy', 'Long-Tailed Learning']
+  },
+  {
+    id: 'chatbot-oos-2026',
+    title: 'How Confident Should a Chatbot Be? Computational Intelligence for Honest Out-of-Scope Detection in Intent Recognition',
+    authors: ['Muhammad Irfan Aslam', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Akhlaqur Rahman'],
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
+    keywords: ['Chatbots', 'Intent Recognition', 'Out-of-Scope Detection', 'Calibration']
+  },
+  {
+    id: 'wildfire-monitoring-2026',
+    title: 'Stress-Testing Computational Intelligence for Australian Wildfire Monitoring: Continental-Scale Clustering, Forecasting, and Sensor Placement',
+    authors: ['Bisma Ali', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Amin Beheshti', 'Akhlaqur Rahman'],
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
+    keywords: ['Wildfire', 'Forecasting', 'Clustering', 'Sensor Placement']
+  },
+  {
+    id: 'prescriber-fragmentation-2026',
+    title: 'Detecting Prescriber Fragmentation with AI-Informed Trajectory Analysis',
+    authors: ['Svetlana Kolos', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Mostafa Kamalpour', 'Amin Beheshti'],
+    year: 2026, type: 'conference', status: 'accepted', ...SSCI_2027,
+    keywords: ['Healthcare Analytics', 'Trajectory Analysis', 'Prescribing']
+  },
+
+  /* ───────────── Under Review ───────────── */
   {
     id: 'phishattn-2026',
     title: 'PhishAttn: Fusing Character-Level Sequence Features and Lexical Descriptors for Phishing URL Detection Across Heterogeneous Sources',
@@ -182,41 +217,6 @@ window.NEURASEC_PUBLICATIONS = [
     year: 2026, type: 'journal', status: 'review',
     venue: 'Physical and Engineering Sciences in Medicine', details: 'Springer',
     keywords: ['Medical Imaging', 'Chest X-ray', 'Squeeze-and-Excitation', 'Lung Disease']
-  },
-  {
-    id: 'chatbot-oos-2026',
-    title: 'How Confident Should a Chatbot Be? Computational Intelligence for Honest Out-of-Scope Detection in Intent Recognition',
-    authors: ['Muhammad Irfan Aslam', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Akhlaqur Rahman'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
-    keywords: ['Chatbots', 'Intent Recognition', 'Out-of-Scope Detection', 'Calibration']
-  },
-  {
-    id: 'iot-malware-leakage-2026',
-    title: 'Leakage-Controlled Dynamic Analysis for Cross-Architecture IoT Malware Detection',
-    authors: ['Arooj Fatima', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Akhlaqur Rahman'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
-    keywords: ['IoT Malware', 'Dynamic Analysis', 'Data Leakage', 'Cybersecurity']
-  },
-  {
-    id: 'milk10k-skin-lesion-2026',
-    title: 'Multimodal Fusion of Paired Clinical and Dermoscopic Images for Long-Tailed Skin Lesion Classification on MILK10k',
-    authors: ['Bisma Ali', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Thanh Thi Nguyen'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
-    keywords: ['Skin Lesions', 'Multimodal Fusion', 'Dermoscopy', 'Long-Tailed Learning']
-  },
-  {
-    id: 'wildfire-monitoring-2026',
-    title: 'Stress-Testing Computational Intelligence for Australian Wildfire Monitoring: Continental-Scale Clustering, Forecasting, and Sensor Placement',
-    authors: ['Bisma Ali', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Amin Beheshti', 'Akhlaqur Rahman'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
-    keywords: ['Wildfire', 'Forecasting', 'Clustering', 'Sensor Placement']
-  },
-  {
-    id: 'prescriber-fragmentation-2026',
-    title: 'Detecting Prescriber Fragmentation with AI-Informed Trajectory Analysis',
-    authors: ['Svetlana Kolos', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Mostafa Kamalpour', 'Amin Beheshti'],
-    year: 2026, type: 'conference', status: 'review', ...SSCI_2027,
-    keywords: ['Healthcare Analytics', 'Trajectory Analysis', 'Prescribing']
   },
   {
     id: 'bidsleep-2026',
