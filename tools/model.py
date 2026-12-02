@@ -102,6 +102,7 @@ class Site:
 
         self.members = sorted(members, key=lambda m: (
             gidx.get(m['group'], 99),
+            0 if m.get('pinned') else 1,
             -score(m) if m['group'] in by_contrib else 0,
             -peer(m) if m['group'] in by_contrib else 0,
             m['_order']))

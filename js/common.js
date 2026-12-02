@@ -129,6 +129,7 @@
   const peer = (m) => m.pubs.filter((p) => p.numbered).length;
   MEMBERS.sort((a, b) =>
     (groupIdx.get(a.group) ?? 99) - (groupIdx.get(b.group) ?? 99) ||
+    (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0) ||
     (sortedGroups.has(a.group) ? NS.contributionScore(b) - NS.contributionScore(a) || peer(b) - peer(a) : 0) ||
     a._order - b._order);
   MEMBERS.forEach((m, i) => { m._order = i; });

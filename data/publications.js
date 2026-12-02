@@ -30,6 +30,24 @@ window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Published ───────────── */
   {
+    id: 'quantum-deepfake-audio-2026',
+    title: 'Quantum Gate Optimization in Hybrid Neural Networks for Deepfake Audio Detection',
+    authors: ['Abdullah Khan', 'Wazir Zada Khan', 'Ayesha Siddiqa', 'Qazi Emad Ul Haq'],
+    year: 2026, type: 'journal', status: 'published',
+    venue: 'Scientific Reports', details: 'Nature Portfolio',
+    doi: '10.1038/s41598-026-79425-x',
+    keywords: ['Quantum Machine Learning', 'Deepfake Audio', 'Hybrid Neural Networks']
+  },
+  {
+    id: 'dual-stream-tcn-can-ids-2026',
+    title: 'A Compact Dual-Stream Multi-Scale Separable Temporal Convolutional Network for Controller Area Network Intrusion Detection',
+    authors: ['Abdullah Khan', 'Ayesha Siddiqa', 'Wazir Zada Khan', 'Qazi Emad Ul Haq'],
+    year: 2026, type: 'journal', status: 'published',
+    venue: 'Future Internet', details: 'Vol. 18, No. 11, Art. 625 · MDPI',
+    doi: '10.3390/fi18110625',
+    keywords: ['CAN Bus', 'Intrusion Detection', 'Temporal Convolutional Network', 'Automotive Security']
+  },
+  {
     id: 'latent-feature-squeezing-2026',
     title: 'Latent-Space Feature Squeezing for Adversarially Robust Intrusion Detection on IoT Edge Devices',
     authors: ['Mansooreh Mirzaei', 'Shahrzad Saremi', 'Abdullah Khan', 'Hassan Ahmed', 'Parvin Rastegari', 'Maryam Nooraei Abadeh', 'Rania Shibl', 'Marzieh Varposhti', 'Thanh Thi Nguyen'],
