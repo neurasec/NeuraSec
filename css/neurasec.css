@@ -755,6 +755,8 @@ a.partner:hover .partner__go, a.partner:focus-visible .partner__go { opacity: 1;
 .panel { padding: 1.4rem; border-radius: var(--r); background: var(--surface); border: 1px solid var(--border); }
 .panel + .panel { margin-top: 1rem; }
 .panel__title { font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+.panel__text { font-size: .93rem; line-height: 1.75; color: var(--text); }
+.panel__text + .panel__text { margin-top: .85rem; }
 .aside { position: sticky; top: calc(var(--nav-h) + 1rem); }
 @media (max-width: 960px) { .aside { position: static; } }
 

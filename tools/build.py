@@ -208,6 +208,8 @@ class Builder:
             d['sameAs'] = same
         if m.get('expertise'):
             d['knowsAbout'] = m['expertise']
+        if m.get('bio'):
+            d['description'] = m['bio'][0]
         return d
 
     def article_ld(self, p):
@@ -318,9 +320,10 @@ class Builder:
         pubs = [p for p in m['pubs'] if p in self.S.public_pubs()]
         facts = ''.join('<li>%s</li>' % x for x in (esc(m['institution']), esc(m['country']), ('ORCID: <a href="https://orcid.org/%s">%s</a>' % (m['orcid'], m['orcid'])) if m.get('orcid') else '') if x)
         links = ''.join('<li><a href="%s">%s</a></li>' % (esc(v), esc(k.capitalize())) for k, v in m['links'].items())
-        body = ('<div class="container"><article class="seo-profile"><h1>%s</h1><p>%s &middot; %s</p><ul class="seo-list">%s%s</ul>%s%s'
+        body = ('<div class="container"><article class="seo-profile"><h1>%s</h1><p>%s &middot; %s</p><ul class="seo-list">%s%s</ul>%s%s%s'
                 '<p><a href="people.html">&larr; All people</a></p></article></div>') % (
             esc(name), esc(m['role']), esc(self.S.group_title(m['group'])), facts, links,
+            ('<h2>About</h2>%s' % ''.join('<p>%s</p>' % esc(t) for t in m['bio'])) if m.get('bio') else '',
             ('<h2>Research interests</h2><p>%s</p>' % esc(', '.join(m['expertise']))) if m['expertise'] else '',
             ('<h2>Publications</h2><ol class="seo-list" reversed>%s</ol>' % ''.join(self.pub_li(p) for p in pubs)) if pubs else '')
         s = s.replace('<main id="profile"></main>', '<main id="profile" data-member="%s">%s</main>' % (m['id'], body), 1)

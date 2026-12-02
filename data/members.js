@@ -13,7 +13,8 @@
       add that spelling to `aliases`.
 
    Optional fields: `orcid` (just the 16-digit iD), `joined` ('YYYY-MM'),
-   `tags`, `expertise`, `email`, `links.website`.
+   `tags`, `expertise`, `email`, `links.website`, `bio` (a list of
+   paragraphs, shown as an "About" section on the profile page).
 
    group: leadership | advisors | core | interdisciplinary | former
    Groups marked `sortByContribution` are ordered automatically by
@@ -538,6 +539,31 @@ window.NEURASEC_MEMBERS = [
     location: { city: 'Dhaka', lat: 23.87, lng: 90.40 },
     links: { linkedin: 'https://www.linkedin.com/in/abir-hasan-talha' },
     photo: 'abir-hasan-talha.jpg'
+  },
+  {
+    id: 'galvin-lee',
+    orcid: '0009-0005-3216-7774',
+    name: 'Galvin Lee Kuan Sian',
+    aliases: ['Galvin Lee', 'Galvin Kuan Sian Lee'],
+    group: 'interdisciplinary',
+    role: 'Lecturer & Programme Coordinator',
+    institution: "School of Diploma and Professional Studies, Taylor's College",
+    country: 'Malaysia', flag: '🇲🇾',
+    location: { city: 'Subang Jaya', lat: 3.07, lng: 101.59 },
+    joined: '2026-12',
+    expertise: ['Consumer Behaviour', 'E-commerce', 'AI in Marketing', 'Business Education', 'Educational Technology', 'ESD'],
+    tags: ['PhD Candidate · Asia-Europe Institute, Universiti Malaya', 'FRSA'],
+    links: {
+      linkedin: 'https://linkedin.com/in/galvlee',
+      scholar: 'https://scholar.google.com/citations?user=s0UAEnEAAAAJ',
+      website: 'https://galvinlee.com'
+    },
+    photo: 'galvin-lee.jpg',
+    bio: [
+      "Galvin Lee Kuan Sian is a Lecturer of Marketing and Economics and Programme Coordinator of the Diploma in Business at Taylor's College, and a PhD candidate at the Asia-Europe Institute, Universiti Malaya, where his research examines consumer behaviour in Malaysia and the wider ASEAN region. He holds an MBA in Marketing from the University of Bedfordshire and a first-class honours degree in Finance and Economics from UWE Bristol and Taylor's University.",
+      "His teaching focuses on AI-powered, experiential and gamified learning, and he has won awards at national and international EdTech and innovation competitions for tools developed in his Innovation Lab. He is a registered Inventor (Inv.) of the International Federation of Inventors' Associations, a finalist of the QS Reimagine Education Awards 2026 and the Global Educator Award 2026 (MOHE), a Fellow of the Royal Society of Arts, a Member of the Chartered Institute of Marketing and a Ten Outstanding Young Malaysians honouree.",
+      "His research interests are consumer behaviour, e-commerce, AI in marketing, business education, educational technology and education for sustainable development. He publishes in WoS- and Scopus-indexed journals and serves on the editorial boards and reviewer panels of several SSCI, Scopus and ABDC journals. He is also Founder and Managing Director of Sri Sarjana Online Tuition and founder of the Galvin Lee Group of education brands."
+    ]
   },
 
   /* ── Former Members ── */
