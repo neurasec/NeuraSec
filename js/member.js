@@ -132,6 +132,7 @@
       (m.pubs.length || m.led.length ? '<div class="stats">' + stats.map(([n, l]) => '<div class="stat"><div class="stat__num">' + n + '</div><div class="stat__label">' + l + '</div></div>').join('') + '</div>' : '') +
       '<div class="profile-layout">' +
         '<div>' +
+          ((m.bio || []).length ? '<div class="panel"><h2 class="panel__title">About</h2>' + m.bio.map((t) => '<p class="panel__text">' + esc(t) + '</p>').join('') + '</div>' : '') +
           (summary ? '<div class="panel"><h2 class="panel__title">Research contributions</h2><dl>' + summary + '</dl>' +
             '<a class="more-link" href="publications.html?member=' + encodeURIComponent(m.id) + '">Filter the publications list by ' + esc(m.name) + ' ' + NS.icon.arrowRight + '</a></div>' : '') +
           pubsHTML +

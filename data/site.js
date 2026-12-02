@@ -14,6 +14,9 @@ window.NEURASEC_SETTINGS = {
 };
 
 window.NEURASEC_NEWS = [
+  { date: '2026-12', tag: 'Membership',
+    text: "Galvin Lee Kuan Sian (Taylor's College and Universiti Malaya, Malaysia) joins NeuraSec as a researcher, with expertise in consumer behaviour, e-commerce, AI in marketing and educational technology",
+    members: ['galvin-lee'] },
   { date: '2026-11', tag: 'Membership',
     text: 'Dr. Aftab Ara (Assistant Professor, College of Business, University of Hail, Saudi Arabia) joins as an international advisor, with expertise in AI impact in business, human resource and knowledge management, sustainable development and generative AI',
     members: ['aftab-ara'] },
