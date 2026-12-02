@@ -30,6 +30,17 @@ window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Published ───────────── */
   {
+    id: 'bparc-2026',
+    title: 'BPARC: Bilaterally Player-Aware Resource Compensation for Rain-Interrupted Limited-Overs Cricket Matches',
+    authors: ['Abdul Mateen', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Mansooreh Mirzaei', 'Anthony Bedford', 'Erica Mealy', 'Mingzhong Wang'],
+    year: 2026, type: 'conference', status: 'published',
+    venue: 'The 18th Australasian Conference on Mathematics and Computers in Sport',
+    details: 'Presented 2026',
+    url: 'https://research.usc.edu.au/esploro/outputs/conferencePaper/BPARC-Bilaterally-Player-Aware-Resource-Compensation-for/991278232702621',
+    pdf: 'https://www.researchgate.net/publication/414949661_BPARC_BILATERALLY_PLAYER-AWARE_RESOURCE_COMPENSATION_FOR_RAIN-INTERRUPTED_LIMITED-OVERS_CRICKET_MATCHES',
+    keywords: ['Sports Analytics', 'Cricket', 'DLS Method', 'Fairness']
+  },
+  {
     id: 'quantum-deepfake-audio-2026',
     title: 'Quantum Gate Optimization in Hybrid Neural Networks for Deepfake Audio Detection',
     authors: ['Abdullah Khan', 'Wazir Zada Khan', 'Ayesha Siddiqa', 'Qazi Emad Ul Haq'],
@@ -139,15 +150,6 @@ window.NEURASEC_PUBLICATIONS = [
     details: 'Institute of Central Computation and Knowledge',
     pdf: 'https://www.researchgate.net/publication/414490663_Urdu_to_Roman_Urdu_Transliteration_Using_Bi-Directional_LSTM_and_Attention_Mechanisms',
     keywords: ['Urdu NLP', 'Transliteration', 'BiLSTM', 'Attention']
-  },
-  {
-    id: 'bparc-2026',
-    title: 'BPARC: Bilaterally Player-Aware Resource Compensation for Rain-Interrupted Limited-Overs Cricket Matches',
-    authors: ['Abdul Mateen', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Mansooreh Mirzaei', 'Anthony Bedford', 'Erica Mealy', 'Mingzhong Wang'],
-    year: 2026, type: 'conference', status: 'accepted',
-    venue: 'The 18th Australasian Conference on Mathematics and Computers in Sport',
-    pdf: 'https://www.researchgate.net/publication/414949661_BPARC_BILATERALLY_PLAYER-AWARE_RESOURCE_COMPENSATION_FOR_RAIN-INTERRUPTED_LIMITED-OVERS_CRICKET_MATCHES',
-    keywords: ['Sports Analytics', 'Cricket', 'DLS Method', 'Fairness']
   },
   {
     id: 'iomt-ids-benchmark-2026',
