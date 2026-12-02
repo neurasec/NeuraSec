@@ -13,7 +13,7 @@
       add that spelling to `aliases`.
 
    Optional fields: `orcid` (just the 16-digit iD), `joined` ('YYYY-MM'),
-   `tags`, `expertise`, `email`, `links.website`, `bio` (a list of
+   `tags`, `expertise`, `email`, `links.website`, `pinned: true` (listed first in its group), `bio` (a list of
    paragraphs, shown as an "About" section on the profile page).
 
    group: leadership | advisors | core | interdisciplinary | former
@@ -201,7 +201,7 @@ window.NEURASEC_MEMBERS = [
     orcid: '0000-0002-8607-7783',
     name: 'Abdul Mateen',
     group: 'core',
-    role: 'Senior Researcher',
+    role: 'Lecturer',
     institution: 'Department of Computer Science, FAST-NUCES, Chiniot-Faisalabad Campus',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Chiniot', lat: 31.72, lng: 72.98 },
@@ -312,7 +312,7 @@ window.NEURASEC_MEMBERS = [
     orcid: '0009-0009-8061-9738',
     name: 'Arooj Fatima',
     group: 'core',
-    role: 'Researcher · Member',
+    role: 'Lecturer',
     institution: 'Department of Computer Science, University of Wah, Wah Cantt',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Wah Cantt', lat: 33.78, lng: 72.73 },
@@ -324,7 +324,7 @@ window.NEURASEC_MEMBERS = [
     name: 'Ridda Jameel',
     aliases: ['Ridda Jamil'],
     group: 'core',
-    role: 'Researcher · Member',
+    role: 'Lecturer',
     institution: 'Department of Computer Science, University of Wah, Wah Cantt',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Wah Cantt', lat: 33.78, lng: 72.73 },
@@ -367,7 +367,7 @@ window.NEURASEC_MEMBERS = [
     id: 'shahzad-tanveer',
     name: 'Shahzad Tanveer',
     group: 'core',
-    role: 'Member · Masters Student',
+    role: 'Graduate Student',
     institution: 'Department of Computer Science, FAST-NUCES, Chiniot-Faisalabad Campus',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Chiniot', lat: 31.72, lng: 72.98 }
@@ -387,7 +387,7 @@ window.NEURASEC_MEMBERS = [
     id: 'saood-ahmed',
     name: 'Saood Ahmed',
     group: 'core',
-    role: 'Researcher · Member',
+    role: 'Graduate Student',
     institution: 'Department of Electrical Engineering, University of Management and Technology, Lahore',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Lahore', lat: 31.45, lng: 74.29 },
@@ -407,9 +407,11 @@ window.NEURASEC_MEMBERS = [
   },
   {
     id: 'manar-makki-shaalan',
+    prefix: 'Dr.',
     name: 'Manar Makki Shaalan',
     group: 'core',
-    role: 'Assistant Lecturer in Mathematics · PhD Scholar',
+    pinned: true,
+    role: 'Assistant Lecturer in Mathematics',
     institution: 'University of Babylon, Babylon',
     country: 'Iraq', flag: '🇮🇶',
     location: { city: 'Babylon', lat: 32.48, lng: 44.43 },
@@ -440,7 +442,7 @@ window.NEURASEC_MEMBERS = [
     id: 'nida-ali',
     name: 'Nida Ali',
     group: 'interdisciplinary',
-    role: 'Researcher · Member',
+    role: 'Lecturer',
     institution: 'The University of Lahore',
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Lahore', lat: 31.39, lng: 74.24 },
