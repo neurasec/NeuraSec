@@ -14,6 +14,9 @@ window.NEURASEC_SETTINGS = {
 };
 
 window.NEURASEC_NEWS = [
+  { date: '2026-12', tag: 'Conference',
+    text: 'From Personal Confidence to Public Concern: The Uneven Landscape of Generative AI Trust accepted for presentation at HCI International 2027 (AI-HCI), Berlin, Germany, 25–30 July 2027',
+    publication: 'genai-trust-hci-2027' },
   { date: '2026-12', tag: 'Membership',
     text: "Galvin Lee Kuan Sian (Taylor's College and Universiti Malaya, Malaysia) joins NeuraSec as a researcher, with expertise in consumer behaviour, e-commerce, AI in marketing and educational technology",
     members: ['galvin-lee'] },

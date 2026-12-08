@@ -142,6 +142,14 @@ window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Accepted / In Press ───────────── */
   {
+    id: 'genai-trust-hci-2027',
+    title: 'From Personal Confidence to Public Concern: The Uneven Landscape of Generative AI Trust',
+    authors: ['Tanja Pavleska', 'Shahrzad Saremi', 'Rania Shibl', 'Hassan Ahmed', 'Martin Mihajlov'],
+    year: 2026, type: 'conference', status: 'accepted',
+    venue: 'AI-HCI: 8th International Conference on Artificial Intelligence in HCI (HCI International 2027, HCII 2027)', details: 'Estrel Hotel and Congress Center, Berlin, Germany, 25–30 July 2027 · To be published in the conference proceedings by Springer Nature',
+    keywords: ['Generative AI', 'Trust', 'Human-Computer Interaction']
+  },
+  {
     id: 'urdu-transliteration-2026',
     title: 'Urdu to Roman Urdu Transliteration Using Bi-Directional LSTM and Attention Mechanisms',
     authors: ['Hassan Ahmed', 'Abdullah Khan', 'Hassan Khan'],
@@ -279,14 +287,6 @@ window.NEURASEC_PUBLICATIONS = [
     year: 2026, type: 'journal', status: 'submitted',
     venue: 'ACM Transactions on Quantum Computing', details: 'ACM',
     keywords: ['Quantum Machine Learning', 'U-Net', 'Glioma Segmentation']
-  },
-  {
-    id: 'genai-trust-hci-2027',
-    title: 'From Personal Confidence to Public Concern: The Uneven Landscape of Generative AI Trust',
-    authors: ['Tanja Pavleska', 'Shahrzad Saremi', 'Rania Shibl', 'Hassan Ahmed', 'Martin Mihajlov'],
-    year: 2026, type: 'conference', status: 'submitted',
-    venue: 'AI-HCI: 8th International Conference on Artificial Intelligence in HCI (HCI International 2027)', details: 'Estrel Hotel and Congress Center, Berlin, Germany, 25–30 July 2027',
-    keywords: ['Generative AI', 'Trust', 'Human-Computer Interaction']
   },
   {
     id: 'genai-outsourcing-learning-2026',
