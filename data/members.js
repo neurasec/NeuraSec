@@ -13,7 +13,7 @@
       add that spelling to `aliases`.
 
    Optional fields: `orcid` (just the 16-digit iD), `joined` ('YYYY-MM'),
-   `tags`, `expertise`, `email`, `links.website`, `pinned: true` (listed first in its group), `bio` (a list of
+   `tags`, `expertise`, `email`, `links.website`, `pinned: true` (listed first in its group), `sections` (CV-style blocks, see Hassan Ahmed's entry), `bio` (a list of
    paragraphs, shown as an "About" section on the profile page).
 
    group: leadership | advisors | core | interdisciplinary | former
@@ -43,13 +43,96 @@ window.NEURASEC_MEMBERS = [
     country: 'Pakistan', flag: '🇵🇰',
     location: { city: 'Chiniot', lat: 31.72, lng: 72.98 },
     expertise: ['Cybersecurity', 'Deep Learning', 'NLP', 'XAI', 'LLMs', 'Computer Vision'],
-    tags: ['MS Computer Science', 'Instructor · FAST-NUCES'],
+    tags: ['MS Computer Science', 'Instructor · FAST-NUCES', 'Team Lead · SYNTERA'],
     email: 'hassan.ahmed@nu.edu.pk',
     links: {
       linkedin: 'https://www.linkedin.com/in/hassanahmed1166/',
-      scholar: 'https://scholar.google.com/citations?user=a7hJLzwAAAAJ',
-      website: 'https://hassanahmed1166.github.io/'
+      scholar: 'https://scholar.google.com/citations?user=a7hJLzwAAAAJ'
     },
+    bio: [
+      "Hassan Ahmed is the founder and lead researcher of NeuraSec Research Group, an international research community working on applied AI and cybersecurity, and a Team Lead and Researcher at SYNTERA Research Group (from October 2026), an applied AI and connected-systems group spanning AI for Health, Smart Health Home, AI for Agriculture, AI for Education, the Internet of Things and the Internet of Vehicles. He is an Instructor in the Department of Computer Science at FAST-NUCES (CFD Campus), Pakistan.",
+      "He holds an MS in Computer Science from the University of Wah (2024) and a BS in Computer Science (Software Engineering) from COMSATS University Islamabad, Wah Campus (2022).",
+      "His research covers AI and cybersecurity (intrusion detection, adversarially robust learning, CAN bus, UAV and IoT/IoMT security, phishing, malware and LLM jailbreak detection), NLP for low-resource languages, AI for healthcare, trustworthy and explainable AI, and computational intelligence for society, from disaster monitoring to generative AI in education. He reviews for journals including Expert Systems with Applications and Neural Networks and serves on programme committees such as IEEE SSCI 2027."
+    ],
+    sections: [
+      { title: 'Education', items: [
+        { t: 'Master of Science in Computer Science', s: 'University of Wah, Wah Cantt, Pakistan', d: '2022 – 2024' },
+        { t: 'Bachelor of Computer Science (Specialization in Software Engineering)', s: 'COMSATS University Islamabad, Wah Campus, Pakistan', d: '2018 – 2022' }
+      ] },
+      { title: 'Experience', items: [
+        { t: 'Team Lead & Researcher', s: 'SYNTERA Research Group', u: 'https://syntera.au/', d: 'Oct 2026 – present' },
+        { t: 'Instructor', s: 'Department of Computer Science, FAST-NUCES, CFD Campus, Pakistan', u: 'https://cfd.nu.edu.pk/faculty/hassan-ahmed/', d: 'Aug 2024 – present', b: [
+          'Teaches and mentors undergraduate students',
+          'Courses: Professional Practices in IT, Programming Fundamentals, Operating Systems, Computer Networks, IT in Business'] },
+        { t: 'Founder & Lead Researcher', s: 'NeuraSec Research Group', u: 'https://neurasec.github.io/NeuraSec/', d: 'Aug 2024 – present' },
+        { t: 'Graduate Assistant', s: 'Department of Computer Science, University of Wah, Pakistan', d: 'Nov 2022 – Jun 2024', b: [
+          'Conducted labs for undergraduate students (Programming Fundamentals, Applications of ICT)'] },
+        { t: 'Intern', s: 'IT Department, Pakistan Ordnance Factories, Wah Cantt, Pakistan', d: 'Jul 2022 – Oct 2022', b: [
+          'Database management, analysis of network topologies and support for implementing network protocols',
+          'Presented ongoing projects to technical and non-technical audiences'] }
+      ] },
+      { title: 'Committees & Memberships', items: [
+        { t: 'National Computing Education Accreditation Council (NCEAC) Committee', s: 'FAST-NUCES, CFD Campus', d: 'Member' },
+        { t: 'Course Folder Review Committee', s: 'FAST-NUCES, CFD Campus', d: 'Member' },
+        { t: 'Organizing Committee and Technical Program Committee, ICIT 2024 and 2026', s: 'International Conference on IT and Industrial Technologies', d: 'Member' },
+        { t: 'Microsoft Learn Student Ambassadors, FAST CFD Chapter', s: 'Faculty mentor', d: 'Mentor' },
+        { t: 'SYNTERA Research Group', s: 'Team Lead & Researcher', u: 'https://syntera.au/' },
+        { t: 'NeuraSec Research Group', s: 'Founder & Lead Researcher', u: 'https://neurasec.github.io/NeuraSec/' }
+      ] },
+      { title: 'Awards & Honours', items: [
+        { t: 'Outstanding Contribution Award (Prime Minister of Pakistan)', s: 'All Pakistan Minorities Heritage Photography Contest', d: '18 Apr 2023' },
+        { t: 'Naat competitions (winner, multiple times)', s: 'Inter-university and national competitions, including Pakistan National Arts Council (second position, 2023), YPDC UCP (winner, 2023), University of Wah and COMSATS Wah (2018 – 2024), FGEI (2013)' },
+        { t: 'Kalam-e-Iqbal and Milli Naghma competitions (winner)', s: 'COMSATS University Islamabad, Wah Campus (2018 – 2019) and FGEI national competition (2013)' }
+      ] },
+      { title: 'Academic Service', items: [
+        { label: 'Journal reviewer' },
+        { t: 'Expert Systems with Applications', s: 'Elsevier', u: 'https://www.sciencedirect.com/journal/expert-systems-with-applications', d: 'Dec 2026 – present' },
+        { t: 'Biomedical Signal Processing and Control', s: 'Elsevier', u: 'https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control', d: 'Nov 2026 – present' },
+        { t: 'International Journal of Intelligent Computing and Cybernetics', s: 'Emerald', u: 'https://www.emeraldgrouppublishing.com/journal/ijicc', d: 'Aug 2026 – present' },
+        { t: 'Journal of Applied Research in Higher Education', s: 'Emerald', u: 'https://www.emerald.com/jarhe', d: 'Aug 2026 – present' },
+        { t: 'Education Innovations: Systems and Future Learning', s: 'Emerald', u: 'https://www.emeraldgrouppublishing.com/journal/eisfl', d: 'Jul 2026 – present' },
+        { t: 'Neural Networks', s: 'Elsevier', u: 'https://www.sciencedirect.com/journal/neural-networks', d: 'Jan 2026 – present' },
+        { label: 'Conference technical program committee member' },
+        { t: 'IEEE Symposium Series on Computational Intelligence (SSCI 2027)', s: 'Gold Coast, Queensland, Australia', d: '14 – 17 Feb 2027' },
+        { t: 'IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT 2026)', s: 'Kobe, Japan', u: 'https://www.ieee-aiot.org/2026/index.php', d: '14 – 16 Dec 2026' },
+        { t: 'The 6th International Multi-Conference on Artificial Intelligence Technology (MCAIT 2026)', s: 'Taibah University, Madinah, Saudi Arabia', u: 'https://mcait2026.org/', d: '3 – 5 Nov 2026' },
+        { t: 'The 13th IEEE International Symposium on Image, Video and Communications (ISIVC 2026)', s: 'Beni Mellal, Morocco', u: 'https://www.isivc.org/pages/callforpapers.php', d: '20 May 2026' },
+        { t: 'International Conference on Science, Methodologies and Technologies for Sustainable Development (SciMeTech-SD-26)', s: 'École Supérieure des Technologies, Essaouira, Morocco', u: 'https://www.scimetech.com/sd26/', d: '17 – 19 May 2026' },
+        { t: 'International Conference on IT and Industrial Technologies (ICIT 2026)', s: 'FAST-NUCES, CFD Campus, Pakistan', u: 'https://www.icit.nu.edu.pk/', d: '30 Mar – 1 Apr 2026' },
+        { t: 'International Conference on AI and Green Computing', s: 'Campus Mghilla, Beni Mellal, Morocco', u: 'https://icaigc.com/', d: '14 – 16 May 2025' },
+        { t: 'International Conference on IT and Industrial Technologies (ICIT 2024)', s: 'FAST-NUCES, CFD Campus, Pakistan', u: 'https://www.icit.nu.edu.pk/', d: '10 – 12 Dec 2024' },
+        { label: 'Conference reviewer' },
+        { t: '19th Asian Conference on Intelligent Information and Database Systems (ACIIDS 2027)', s: 'Bali, Indonesia', u: 'https://aciids.pwr.edu.pl/2027/', d: '5 – 7 Apr 2027' },
+        { t: 'Futures 26: 2nd International Conference on AI in Education, Business & Society', s: 'Luxembourg School of Business, Luxembourg', u: 'https://futures.researchchair.org/', d: '13 – 14 Jul 2026' }
+      ] },
+      { title: 'Conference Participation', items: [
+        { label: 'Presenter' },
+        { t: 'Mediterranean Conference on Emerging Technologies and Systems (MCETS 2026)', s: 'Larnaca, Cyprus', u: 'https://mcets.org/', d: '29 – 30 Oct 2026' },
+        { t: '2nd International Conference on Emerging Technologies in Electronics, Computing and Communication (ICETECC 2025)', s: 'Mehran University of Engineering & Technology, Jamshoro, Pakistan', u: 'https://icetecc.muet.edu.pk/index.php', d: '23 – 25 Apr 2025' },
+        { t: '4th International Conference on Smart Plant Protection', s: 'MNS-University of Agriculture, Multan, Pakistan', u: 'https://mnsuam.edu.pk/index.php/4th-international-conference-on-smart-plant-protection', d: '30 – 31 Oct 2024' },
+        { label: 'Attendee' },
+        { t: "Leaders' Conference on AI in Education and Institutional Leadership", s: 'FAST-NUCES, CFD Campus, Pakistan', u: 'https://cfd.nu.edu.pk/highlights/', d: '25 – 26 Jun 2025' },
+        { t: '8th Multi-Disciplinary Student Research International Conference', s: 'University of Wah, Wah Cantt, Pakistan', u: 'https://www.uow.edu.pk/oric/', d: '6 – 7 Dec 2023' }
+      ] },
+      { title: 'Courses & Training', items: [
+        { t: 'Industrial Automation and Programmable Logic Controllers (PLCs)', s: 'FAST-NUCES, CFD Campus', d: '2025' },
+        { t: 'Problem-Based Learning in Outcome-Based Education (OBE)', s: 'FAST-NUCES, CFD Campus', d: '2024' },
+        { t: 'Two-Day Teacher Training Workshop', s: 'FAST-NUCES, CFD Campus', d: '2024' },
+        { t: 'Machine Learning, AI & Data Science', s: 'Government of Punjab, Pakistan', d: '2024' },
+        { t: 'Introduction to Generative AI', s: 'Google Cloud', d: '2024' },
+        { t: 'Introduction to Cybersecurity', s: 'Cisco Networking Academy', d: '2022' },
+        { t: 'Virtual Assistant, Search Engine Optimization, Data Analytics and Business Intelligence, E-Commerce Management', s: 'DigiSkills.pk', d: '2022' }
+      ] },
+      { title: 'Language Proficiency', items: [
+        { t: 'PTE Academic (Pearson Test of English)', s: 'Overall 71 · Listening 73, Reading 74, Speaking 71, Writing 71', d: '22 Oct 2026' }
+      ] },
+      { title: 'Volunteering & Activities', items: [
+        { t: 'Blood Donation Volunteer', s: 'COMSATS University Islamabad, Wah Campus', d: 'Sep 2019 – Jun 2022', b: ['Organised blood donation camps with the Pakistan Red Crescent Society, drawing over 100 donors per camp'] },
+        { t: 'Media Head, Computing Society', s: 'University of Wah', d: 'Oct 2023 – May 2024', b: ['Led event documentation and coverage and managed a team of photographers'] },
+        { t: 'Photographer, Media & Mass Society', s: 'University of Wah', d: 'Oct 2022 – May 2024' },
+        { t: 'Interests', s: 'Reading, mentoring junior students in STEM, photography, travel, cricket, badminton, cycling and jogging' }
+      ] }
+    ],
     photo: 'hassan-ahmed.jpg'
   },
   {

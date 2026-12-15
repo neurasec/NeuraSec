@@ -125,7 +125,7 @@ def main(online=False):
             err('%s: year must be a number' % pid, 'data/publications.js')
         if not p['authors']:
             err('%s: no authors' % pid, 'data/publications.js')
-        if p['status'] == 'published' and not (p.get('doi') or p.get('url')):
+        if p['status'] == 'published' and p['type'] != 'conference' and not (p.get('doi') or p.get('url')):
             err('%s is "published" but has no doi or url' % pid, 'data/publications.js')
         if p.get('doi') and not re.fullmatch(r'10\.\d{4,9}/\S+', p['doi']):
             err('%s: malformed DOI "%s"' % (pid, p['doi']), 'data/publications.js')

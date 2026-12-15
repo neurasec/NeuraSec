@@ -112,6 +112,18 @@
   const prev = NS.members[(idx - 1 + NS.members.length) % NS.members.length];
   const next = NS.members[(idx + 1) % NS.members.length];
 
+  /* CV-style sections (education, experience, awards, service ...) from m.sections */
+  const sectionsHTML = (m.sections || []).map((sec) =>
+    '<div class="panel"><h2 class="panel__title">' + esc(sec.title) + '</h2><div class="cv">' +
+    sec.items.map((it) => it.label
+      ? '<h3 class="cv__label">' + esc(it.label) + '</h3>'
+      : '<div class="cv__item"><div class="cv__head"><strong class="cv__title">' +
+        (it.u ? '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">' + esc(it.t) + '</a>' : esc(it.t)) + '</strong>' +
+        (it.d ? '<span class="cv__date">' + esc(it.d) + '</span>' : '') + '</div>' +
+        (it.s ? '<div class="cv__sub">' + esc(it.s) + '</div>' : '') +
+        (it.b ? '<ul class="cv__list">' + it.b.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '') + '</div>').join('') +
+    '</div></div>').join('');
+
   root.innerHTML =
     '<section class="profile-hero"><div class="container">' +
       '<nav class="crumbs" aria-label="Breadcrumb"><a href="people.html">' + NS.icon.arrowLeft + 'All people</a><span aria-hidden="true">/</span><span>' + esc(group ? group.title : '') + '</span></nav>' +
@@ -133,6 +145,7 @@
       '<div class="profile-layout">' +
         '<div>' +
           ((m.bio || []).length ? '<div class="panel"><h2 class="panel__title">About</h2>' + m.bio.map((t) => '<p class="panel__text">' + esc(t) + '</p>').join('') + '</div>' : '') +
+          sectionsHTML +
           (summary ? '<div class="panel"><h2 class="panel__title">Research contributions</h2><dl>' + summary + '</dl>' +
             '<a class="more-link" href="publications.html?member=' + encodeURIComponent(m.id) + '">Filter the publications list by ' + esc(m.name) + ' ' + NS.icon.arrowRight + '</a></div>' : '') +
           pubsHTML +

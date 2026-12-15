@@ -192,6 +192,20 @@ class Builder:
             'sameAs': ['https://www.linkedin.com/company/neurasec-research-group/'],
             'knowsAbout': ['Cybersecurity', 'Deep learning', 'Natural language processing', 'Explainable AI', 'AI in healthcare']}
 
+    def cv_section(self, sec):
+        rows = ''
+        for it in sec['items']:
+            if it.get('label'):
+                rows += '<li><strong>%s</strong></li>' % esc(it['label'])
+                continue
+            title = esc(it['t'])
+            if it.get('u'):
+                title = '<a href="%s">%s</a>' % (esc(it['u']), title)
+            bits = ' &middot; '.join(esc(x) for x in (it.get('s'), it.get('d')) if x)
+            rows += '<li>%s%s%s</li>' % (title, (' &mdash; ' + bits) if bits else '',
+                                         ('<ul>%s</ul>' % ''.join('<li>%s</li>' % esc(b) for b in it['b'])) if it.get('b') else '')
+        return '<h2>%s</h2><ul class="seo-list">%s</ul>' % (esc(sec['title']), rows)
+
     def person_ld(self, m):
         same = [v for k, v in m['links'].items() if v]
         if m.get('orcid'):
@@ -320,10 +334,11 @@ class Builder:
         pubs = [p for p in m['pubs'] if p in self.S.public_pubs()]
         facts = ''.join('<li>%s</li>' % x for x in (esc(m['institution']), esc(m['country']), ('ORCID: <a href="https://orcid.org/%s">%s</a>' % (m['orcid'], m['orcid'])) if m.get('orcid') else '') if x)
         links = ''.join('<li><a href="%s">%s</a></li>' % (esc(v), esc(k.capitalize())) for k, v in m['links'].items())
-        body = ('<div class="container"><article class="seo-profile"><h1>%s</h1><p>%s &middot; %s</p><ul class="seo-list">%s%s</ul>%s%s%s'
+        body = ('<div class="container"><article class="seo-profile"><h1>%s</h1><p>%s &middot; %s</p><ul class="seo-list">%s%s</ul>%s%s%s%s'
                 '<p><a href="people.html">&larr; All people</a></p></article></div>') % (
             esc(name), esc(m['role']), esc(self.S.group_title(m['group'])), facts, links,
             ('<h2>About</h2>%s' % ''.join('<p>%s</p>' % esc(t) for t in m['bio'])) if m.get('bio') else '',
+            ''.join(self.cv_section(sec) for sec in m.get('sections', [])),
             ('<h2>Research interests</h2><p>%s</p>' % esc(', '.join(m['expertise']))) if m['expertise'] else '',
             ('<h2>Publications</h2><ol class="seo-list" reversed>%s</ol>' % ''.join(self.pub_li(p) for p in pubs)) if pubs else '')
         s = s.replace('<main id="profile"></main>', '<main id="profile" data-member="%s">%s</main>' % (m['id'], body), 1)

@@ -21,6 +21,10 @@ const SSCI_2027 = {
   venue: '2027 IEEE Symposium Series on Computational Intelligence (SSCI 2027)',
   details: 'Gold Coast, Queensland, Australia, 14–17 February 2027'
 };
+const EDUCON_2027 = {
+  venue: '2027 IEEE Global Engineering Education Conference (EDUCON 2027)',
+  details: 'IEEE'
+};
 const MCETS_2026 = {
   venue: 'Mediterranean Conference on Emerging Technologies and Systems (MCETS 2026)',
   details: 'Larnaca, Cyprus, 29–30 October 2026'
@@ -29,6 +33,23 @@ const MCETS_2026 = {
 window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Published ───────────── */
+  {
+    id: 'artp-2026',
+    title: 'ARTP: A Safety-Conscious Autonomous Red-Team Planner for Penetration Testing',
+    authors: ['Raja Muhammad Bilal Arshad', 'Zain Ali', 'Ali Raza', 'Hassan Ahmed', 'Amir Moeed', 'Abdul Mateen'],
+    year: 2026, type: 'conference', status: 'published',
+    venue: MCETS_2026.venue, details: 'Presented · ' + MCETS_2026.details,
+    keywords: ['Red Teaming', 'Autonomous Agents', 'Penetration Testing', 'AI Safety']
+  },
+  {
+    id: 'iomt-ids-benchmark-2026',
+    title: 'Intrusion Detection for the Internet of Medical Things: A Cost-Aware Comparative Benchmark of Machine Learning Approaches',
+    authors: ['Hassan Ahmed', 'Gordana Dermody', 'Abdul Mateen', 'Shahrzad Saremi', 'Rania Shibl'],
+    year: 2026, type: 'conference', status: 'published',
+    venue: MCETS_2026.venue, details: 'Presented · ' + MCETS_2026.details,
+    pdf: 'https://www.researchgate.net/publication/414497681_Intrusion_Detection_for_the_Internet_of_Medical_Things_A_Cost-Aware_Comparative_Benchmark_of_Machine_Learning_Approaches',
+    keywords: ['IoMT', 'Intrusion Detection', 'Benchmark', 'Machine Learning']
+  },
   {
     id: 'bparc-2026',
     title: 'BPARC: Bilaterally Player-Aware Resource Compensation for Rain-Interrupted Limited-Overs Cricket Matches',
@@ -160,23 +181,6 @@ window.NEURASEC_PUBLICATIONS = [
     keywords: ['Urdu NLP', 'Transliteration', 'BiLSTM', 'Attention']
   },
   {
-    id: 'iomt-ids-benchmark-2026',
-    title: 'Intrusion Detection for the Internet of Medical Things: A Cost-Aware Comparative Benchmark of Machine Learning Approaches',
-    authors: ['Hassan Ahmed', 'Gordana Dermody', 'Abdul Mateen', 'Shahrzad Saremi', 'Rania Shibl'],
-    year: 2026, type: 'conference', status: 'accepted',
-    venue: MCETS_2026.venue, details: MCETS_2026.details,
-    pdf: 'https://www.researchgate.net/publication/414497681_Intrusion_Detection_for_the_Internet_of_Medical_Things_A_Cost-Aware_Comparative_Benchmark_of_Machine_Learning_Approaches',
-    keywords: ['IoMT', 'Intrusion Detection', 'Benchmark', 'Machine Learning']
-  },
-  {
-    id: 'artp-2026',
-    title: 'ARTP: A Safety-Conscious Autonomous Red-Team Planner for Penetration Testing',
-    authors: ['Raja Muhammad Bilal Arshad', 'Zain Ali', 'Ali Raza', 'Hassan Ahmed', 'Amir Moeed', 'Abdul Mateen'],
-    year: 2026, type: 'conference', status: 'accepted',
-    venue: MCETS_2026.venue, details: MCETS_2026.details,
-    keywords: ['Red Teaming', 'Autonomous Agents', 'Penetration Testing', 'AI Safety']
-  },
-  {
     id: 'dyslexia-handwriting-2026',
     title: 'Benchmark Saturation in Synthetic Dyslexia Handwriting Detection: A Seven-Detector Dual-Domain Evaluation With Intrinsic and EigenCAM Explainability',
     authors: ['Javeria Iqbal', 'Hassan Ahmed', 'Hanzla Iqbal', 'Shahrzad Saremi', 'Rania Shibl', 'Alan Wee-Chung Liew', 'Akhlaqur Rahman', 'Mostafa Kamalpour'],
@@ -221,12 +225,119 @@ window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Under Review ───────────── */
   {
+    id: 'edu-ai-agents-governance-2027',
+    title: 'Governing Delegation to AI Agents: A Program-Level Framework for Curriculum and Assessment Alignment',
+    authors: ['Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed', 'Amin Beheshti'],
+    year: 2026, type: 'conference', status: 'review', ...EDUCON_2027,
+    keywords: ['AI Agents', 'Curriculum Design', 'Assessment', 'Engineering Education']
+  },
+  {
+    id: 'edu-ai-competence-accreditation-2027',
+    title: 'Accrediting AI Competence: A Comparative Analysis of Ten Engineering and Computing Accreditation Frameworks',
+    authors: ['Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed', 'Alan Wee-Chung Liew'],
+    year: 2026, type: 'conference', status: 'review', ...EDUCON_2027,
+    keywords: ['AI Competence', 'Accreditation', 'Engineering Education']
+  },
+  {
+    id: 'classroom-handwriting-screening-2027',
+    title: 'Beyond Benchmarks: Stress-Testing Lightweight Detectors for Classroom Handwriting Screening',
+    authors: ['Javeria Iqbal', 'Hassan Ahmed', 'Hanzla Iqbal'],
+    year: 2026, type: 'conference', status: 'review', ...EDUCON_2027,
+    keywords: ['Handwriting Screening', 'Lightweight Detectors', 'Education']
+  },
+  {
+    id: 'gazesimedu-2027',
+    title: 'GazeSimEdu: Personalized Generative Student Agents for Visual Attention Simulation and Instructional Review',
+    authors: ['Furqan Ahmad', 'Kehkashan Kiran', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Akhlaqur Rahman'],
+    year: 2026, type: 'conference', status: 'review', ...EDUCON_2027,
+    keywords: ['Gaze Simulation', 'Generative Agents', 'Instructional Review']
+  },
+  {
+    id: 'genai-outsourcing-learning-2026',
+    title: 'Outsourcing or Learning? Behavioral Pathways of Generative AI Use and Their Associations with Self-Efficacy, Critical Evaluation, and Motivation Among Computer Science Undergraduates',
+    authors: ['Hassan Ahmed', 'Sadegh Rajaei', 'Shahrzad Saremi', 'Rania Shibl', 'Mingzhong Wang', 'Thanh Thi Nguyen'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'ACM Transactions on Computing Education', details: 'ACM',
+    keywords: ['Generative AI', 'Self-Efficacy', 'Critical Thinking', 'CS Education']
+  },
+  {
+    id: 'iot-lightweight-anomaly-2026',
+    title: 'Lightweight Deep Anomaly Detectors for Heterogeneous, Resource-Constrained IoT Devices',
+    authors: ['Hassan Ahmed', 'Furqan Ahmad', 'Kehkashan Kiran', 'Shahrzad Saremi', 'Mingzhong Wang', 'Rania Shibl'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'ACM Transactions on Embedded Computing Systems', details: 'ACM',
+    keywords: ['Anomaly Detection', 'IoT', 'Edge AI', 'Lightweight Models']
+  },
+  {
+    id: 'stress-state-multimodal-2026',
+    title: 'Subject-Independent Stress-State Classification from EEG, fNIRS, and Wrist-Worn Signals: Masked Attention Fusion Tested Against a Protocol-Time Control',
+    authors: ['Abdul Mateen', 'Muhammad Fayyaz', 'Hassan Ahmed', 'Ali Haider', 'Shahrzad Saremi'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'Biomedical Signal Processing and Control', details: 'Elsevier',
+    keywords: ['Stress Detection', 'EEG', 'fNIRS', 'Multimodal Fusion']
+  },
+  {
+    id: 'pqc-governance-2026',
+    title: 'Mandatory Migration as Governance Opportunity: Leveraging the Post-Quantum Cryptography Transition to Embed Research Data Management Controls',
+    authors: ['Peter Embleton', 'Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'Data & Policy', details: 'Cambridge University Press',
+    keywords: ['Post-Quantum Cryptography', 'Data Governance', 'Research Data Management']
+  },
+  {
+    id: 'hydration-agent-2026',
+    title: 'A Context-Aware Multimodal Intelligent Agent for Personalized Hydration Monitoring and Adaptive Alert Management',
+    authors: ['Ikenna Ukabuiro', 'Sunil Raj', 'Khandaker Sohada', 'Akhlaqur Rahman', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'Data Technologies and Applications', details: 'Emerald Publishing',
+    keywords: ['Hydration Monitoring', 'Intelligent Agents', 'Multimodal AI']
+  },
+  {
+    id: 'smart-home-ageing-2026',
+    title: 'Development and Single-Home Field Evaluation of a Local-First Smart Home Monitoring Architecture for Ageing in Place: Proof-of-Concept Study',
+    authors: ['Mingzhong Wang', 'Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed', 'Maryam Ghahramani', 'Raul Fernandez Rojas', 'Calvin Joseph', 'Kerry North', 'Judy Watson', 'Erica Mealy', 'Gordana Dermody'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'JMIR Formative Research', details: 'JMIR Publications',
+    keywords: ['Smart Home', 'Ageing in Place', 'Health Monitoring']
+  },
+  {
+    id: 'quantum-unet-glioma-2026',
+    title: 'Stem-Level Quantum Context Injection in a Full-Width U-Net for Lower-Grade Glioma Segmentation',
+    authors: ['Abdullah Khan', 'Hassan Ahmed', 'Bisma Ali', 'Shahrzad Saremi', 'Gordana Dermody', 'Thanh Thi Nguyen'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'ACM Transactions on Quantum Computing', details: 'ACM',
+    keywords: ['Quantum Machine Learning', 'U-Net', 'Glioma Segmentation']
+  },
+  {
+    id: 'quantum-glioma-dice-2026',
+    title: 'Same Weights, Different Dice: Post-Processing and Evaluation Effects in a Hybrid Quantum Glioma Segmenter',
+    authors: ['Abdullah Khan', 'Hassan Ahmed', 'Bisma Ali', 'Shahrzad Saremi', 'Mingzhong Wang', 'Thanh Thi Nguyen'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'ACM Transactions on Computing for Healthcare', details: 'ACM',
+    keywords: ['Quantum Machine Learning', 'Glioma Segmentation', 'Medical Imaging']
+  },
+  {
+    id: 'sports-injury-bibliometric-2026',
+    title: 'Mapping Artificial Intelligence and Machine Learning Research in Sports Injury Prediction: A Bibliometric Analysis with Growth Modelling, Thematic Evolution and a Research Agenda',
+    authors: ['Sepehr Amooeinejad', 'Mohamadali Rezaeimanesh', 'Hassan Ahmed', 'Mostafa Kamalpour', 'Shahrzad Saremi', 'Rania Shibl'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'European Journal of Education', details: 'Wiley',
+    keywords: ['Sports Injury', 'Bibliometrics', 'Machine Learning']
+  },
+  {
+    id: 'genai-is-users-2026',
+    title: 'Evaluating the Impact of Generative AI on Users in Information Systems',
+    authors: ['Jie Zhu', 'Shahrzad Saremi', 'Rania Shibl', 'Hassan Ahmed', 'Abdul Mateen', 'Mansooreh Mirzaei'],
+    year: 2026, type: 'journal', status: 'review',
+    venue: 'Transactions on Intelligent Systems and Technology', details: 'ACM',
+    keywords: ['Generative AI', 'Information Systems', 'User Impact']
+  },
+  {
     id: 'phishattn-2026',
-    title: 'PhishAttn: Fusing Character-Level Sequence Features and Lexical Descriptors for Phishing URL Detection Across Heterogeneous Sources',
+    title: 'Evaluating Cross-Dataset Generalization in Phishing URL Detection with a Character-Level and Lexical Deep Learning Model',
     authors: ['Hassan Ahmed', 'Arooj Fatima', 'Abdullah Khan', 'Shahrzad Saremi', 'Rania Shibl', 'Mansooreh Mirzaei'],
     year: 2026, type: 'journal', status: 'review',
     venue: 'International Journal of Machine Learning and Cybernetics', details: 'Springer Nature',
-    abstract: 'Phishing attacks impersonate legitimate URLs to steal credentials and financial data. Rule-based detectors fail against rapidly evolving techniques; ML methods rely on handcrafted features. We propose PhishAttn — a hybrid CNN-BiLSTM-Attention model that automatically extracts local and sequential URL features. Evaluated on Kaggle, Mendeley, and PhiUSIIL datasets, the model achieves accuracies of 95.98%, 98.90%, and 99.80% respectively, with an overall accuracy of 98.28% and AUC-ROC of 0.9979.',
     keywords: ['Phishing Detection', 'CNN', 'BiLSTM', 'Attention', 'Cybersecurity']
   },
   {
@@ -257,6 +368,30 @@ window.NEURASEC_PUBLICATIONS = [
 
   /* ───────────── Submitted (awaiting peer review) ───────────── */
   {
+    id: 'alzheimers-nlp-llm-review-2026',
+    title: 'A Systematic Review of Natural Language Processing and Large Language Models for Detecting Alzheimer\'s Disease',
+    authors: ['Hassan Ahmed', 'Ghalib Nadeem', 'Imane Guellil'],
+    year: 2026, type: 'journal', status: 'submitted',
+    venue: 'npj Digital Public Health', details: 'Nature',
+    keywords: ['Alzheimer\'s Disease', 'NLP', 'Large Language Models', 'Systematic Review']
+  },
+  {
+    id: 'llm-unlearning-privacy-2026',
+    title: 'When Forgetting Leaks: Revealing Privacy Risks in LLM Unlearning',
+    authors: ['Meerab Fatima', 'Shahrzad Saremi', 'Hassan Ahmed', 'Rania Shibl', 'Thanh Thi Nguyen'],
+    year: 2026, type: 'journal', status: 'submitted',
+    venue: 'Neural Computing and Applications', details: 'Springer',
+    keywords: ['LLM Unlearning', 'Privacy', 'Large Language Models']
+  },
+  {
+    id: 'pon-dba-survey-2026',
+    title: 'Learning-Based Dynamic Bandwidth Allocation in Passive Optical Networks: A Survey of Evidence and Decision Cost',
+    authors: ['Abdul Mateen', 'Hassan Ahmed', 'A. Rafiq', 'Shahrzad Saremi'],
+    year: 2026, type: 'journal', status: 'submitted',
+    venue: 'Optical Switching and Networking', details: 'Elsevier',
+    keywords: ['Passive Optical Networks', 'Bandwidth Allocation', 'Machine Learning', 'Survey']
+  },
+  {
     id: 'kamalpour-claim-oriented-bibliometrics-2026',
     title: 'Beyond the Map: A Claim-Oriented Framework for Valid, Robust, and Reproducible Bibliometric Research',
     authors: ['Mostafa Kamalpour', 'Hassan Ahmed', 'Shahrzad Saremi', 'Thanh Thi Nguyen', 'Akhlaqur Rahman', 'Rania Shibl'],
@@ -273,73 +408,12 @@ window.NEURASEC_PUBLICATIONS = [
     keywords: ['Knee MRI', 'Radiology Reports', 'Weak Supervision', 'Medical Imaging']
   },
   {
-    id: 'quantum-glioma-dice-2026',
-    title: 'Same Weights, Different Dice: Post-Processing and Evaluation Effects in a Hybrid Quantum Glioma Segmenter',
-    authors: ['Abdullah Khan', 'Hassan Ahmed', 'Bisma Ali', 'Shahrzad Saremi', 'Mingzhong Wang', 'Thanh Thi Nguyen'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'ACM Transactions on Computing for Healthcare', details: 'ACM',
-    keywords: ['Quantum Machine Learning', 'Glioma Segmentation', 'Medical Imaging']
-  },
-  {
-    id: 'quantum-unet-glioma-2026',
-    title: 'Stem-Level Quantum Context Injection in a Full-Width U-Net for Lower-Grade Glioma Segmentation',
-    authors: ['Abdullah Khan', 'Hassan Ahmed', 'Bisma Ali', 'Shahrzad Saremi', 'Gordana Dermody', 'Thanh Thi Nguyen'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'ACM Transactions on Quantum Computing', details: 'ACM',
-    keywords: ['Quantum Machine Learning', 'U-Net', 'Glioma Segmentation']
-  },
-  {
-    id: 'genai-outsourcing-learning-2026',
-    title: 'Outsourcing or Learning? Behavioral Pathways of Generative AI Use and Their Associations with Self-Efficacy, Critical Evaluation, and Motivation Among Computer Science Undergraduates',
-    authors: ['Hassan Ahmed', 'Sadegh Rajaei', 'Shahrzad Saremi', 'Rania Shibl', 'Mingzhong Wang', 'Thanh Thi Nguyen'],
-    year: 2026, type: 'journal', status: 'submitted',
-    keywords: ['Generative AI', 'Self-Efficacy', 'Critical Thinking', 'CS Education']
-  },
-  {
-    id: 'iot-lightweight-anomaly-2026',
-    title: 'Lightweight Deep Anomaly Detectors for Heterogeneous, Resource-Constrained IoT Devices',
-    authors: ['Hassan Ahmed', 'Furqan Ahmad', 'Kehkashan Kiran', 'Shahrzad Saremi', 'Mingzhong Wang', 'Rania Shibl'],
-    year: 2026, type: 'journal', status: 'submitted',
-    keywords: ['Anomaly Detection', 'IoT', 'Edge AI', 'Lightweight Models']
-  },
-  {
-    id: 'stress-state-multimodal-2026',
-    title: 'Subject-Independent Stress-State Classification from EEG, fNIRS, and Wrist-Worn Signals: Masked Attention Fusion Tested Against a Protocol-Time Control',
-    authors: ['Abdul Mateen', 'Muhammad Fayyaz', 'Hassan Ahmed', 'Ali Haider', 'Shahrzad Saremi'],
-    year: 2026, type: 'journal', status: 'submitted',
-    keywords: ['Stress Detection', 'EEG', 'fNIRS', 'Multimodal Fusion']
-  },
-  {
     id: 'agri-price-forecasting-2026',
     title: 'Explainable Ensemble Machine Learning for Agricultural Producer Price Forecasting: A Framework for Transparent Market Intelligence',
     authors: ['Damilare Ogunjobi', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl', 'Akhlaqur Rahman'],
     year: 2026, type: 'journal', status: 'submitted',
     venue: 'The Australian Journal of Agricultural and Resource Economics',
     keywords: ['Price Forecasting', 'Ensemble Learning', 'XAI', 'Agriculture']
-  },
-  {
-    id: 'sports-injury-bibliometric-2026',
-    title: 'Mapping Artificial Intelligence and Machine Learning Research in Sports Injury Prediction: A Bibliometric Analysis with Growth Modelling, Thematic Evolution and a Research Agenda',
-    authors: ['Sepehr Amooeinejad', 'Mohamadali Rezaeimanesh', 'Hassan Ahmed', 'Mostafa Kamalpour', 'Shahrzad Saremi', 'Rania Shibl'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'European Journal of Education', details: 'Wiley',
-    keywords: ['Sports Injury', 'Bibliometrics', 'Machine Learning']
-  },
-  {
-    id: 'smart-home-ageing-2026',
-    title: 'Development and Single-Home Field Evaluation of a Local-First Smart Home Monitoring Architecture for Ageing in Place: Proof-of-Concept Study',
-    authors: ['Mingzhong Wang', 'Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed', 'Maryam Ghahramani', 'Raul Fernandez Rojas', 'Calvin Joseph', 'Kerry North', 'Judy Watson', 'Erica Mealy', 'Gordana Dermody'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'JMIR Formative Research', details: 'JMIR Publications',
-    keywords: ['Smart Home', 'Ageing in Place', 'Health Monitoring']
-  },
-  {
-    id: 'pqc-governance-2026',
-    title: 'Mandatory Migration as Governance Opportunity: Leveraging the Post-Quantum Cryptography Transition to Embed Research Data Management Controls',
-    authors: ['Peter Embleton', 'Rania Shibl', 'Shahrzad Saremi', 'Hassan Ahmed'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'Data & Policy', details: 'Cambridge University Press',
-    keywords: ['Post-Quantum Cryptography', 'Data Governance', 'Research Data Management']
   },
   {
     id: 'ai-business-analytics-2026',
@@ -350,27 +424,13 @@ window.NEURASEC_PUBLICATIONS = [
     keywords: ['Business Analytics', 'Scientometrics', 'AI']
   },
   {
-    id: 'genai-is-users-2026',
-    title: 'Evaluating the Impact of Generative AI on Users in Information Systems',
-    authors: ['Jie Zhu', 'Shahrzad Saremi', 'Rania Shibl', 'Hassan Ahmed', 'Abdul Mateen', 'Mansooreh Mirzaei'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'Transactions on Intelligent Systems and Technology', details: 'ACM',
-    keywords: ['Generative AI', 'Information Systems', 'User Impact']
-  },
-  {
-    id: 'hydration-agent-2026',
-    title: 'A Context-Aware Multimodal Intelligent Agent for Personalized Hydration Monitoring and Adaptive Alert Management',
-    authors: ['Ikenna Ukabuiro', 'Sunil Raj', 'Khandaker Sohada', 'Akhlaqur Rahman', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl'],
-    year: 2026, type: 'journal', status: 'submitted',
-    venue: 'Data Technologies and Applications', details: 'Emerald Publishing',
-    keywords: ['Hydration Monitoring', 'Intelligent Agents', 'Multimodal AI']
-  },
-  {
     id: 'iot-flood-monitoring-2026',
     title: 'Enhanced Internet-of-Things (IoT) Framework for Real-Time Flood Disaster Monitoring and Predictive Analytics Using Multimodal AI',
     authors: ['Ikenna Ukabuiro', 'Henry Odikwa Ndubuisi', 'Chisom Onwubiko Davidson', 'Akhlaqur Rahman', 'MD Sanjid Islam Khan', 'Hassan Ahmed', 'Shahrzad Saremi', 'Rania Shibl'],
     year: 2026, type: 'journal', status: 'submitted',
     venue: 'Journal of Flood Risk Management', details: 'Wiley',
     keywords: ['IoT', 'Flood Monitoring', 'Predictive Analytics', 'Multimodal AI']
-  }
+  },
+
+  /* ───────────── In Preparation ───────────── */
 ];
