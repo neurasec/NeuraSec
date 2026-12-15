@@ -790,4 +790,26 @@
     }, { rootMargin: '0px 0px -40px 0px' });
     els.forEach((el) => io.observe(el));
   };
+  /* Count-up animation: numbers (stats, tiles, hero facts, filter chips) run from 0 to their value
+     when they scroll into view. Skipped for reduced-motion users. */
+  NS.countUp = function (root) {
+    const els = [...(root || document).querySelectorAll('.stat__num, .tile__num, .page-hero__fact b, .chip__n, [data-count]')]
+      .filter((el) => /^\d+$/.test(el.textContent.trim()) && !el.dataset.counted);
+    if (!els.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    const run = (el) => {
+      const end = parseInt(el.textContent, 10), dur = 1100, t0 = performance.now();
+      el.style.minWidth = el.offsetWidth + 'px';
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / dur);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step); else el.style.minWidth = '';
+      };
+      el.textContent = '0';
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) { io.unobserve(e.target); run(e.target); }
+    }), { threshold: 0.3 });
+    els.forEach((el) => { el.dataset.counted = '1'; io.observe(el); });
+  };
 })();

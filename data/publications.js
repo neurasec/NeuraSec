@@ -430,7 +430,5 @@ window.NEURASEC_PUBLICATIONS = [
     year: 2026, type: 'journal', status: 'submitted',
     venue: 'Journal of Flood Risk Management', details: 'Wiley',
     keywords: ['IoT', 'Flood Monitoring', 'Predictive Analytics', 'Multimodal AI']
-  },
-
-  /* ───────────── In Preparation ───────────── */
+  }
 ];

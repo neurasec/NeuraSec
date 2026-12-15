@@ -486,4 +486,5 @@
   });
 
   NS.reveal();
+  NS.countUp();
 })();

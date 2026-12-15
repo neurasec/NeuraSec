@@ -113,8 +113,10 @@
   const next = NS.members[(idx + 1) % NS.members.length];
 
   /* CV-style sections (education, experience, awards, service ...) from m.sections */
+  const TAB_LABELS = { about: 'About', research: 'Research', career: 'Education & experience', service: 'Service', awards: 'Awards', more: 'Training & activities', pubs: 'Publications' };
+  const seenTabs = new Set((m.bio || []).length ? ['about'] : []);
   const sectionsHTML = (m.sections || []).map((sec) =>
-    '<div class="panel"><h2 class="panel__title">' + esc(sec.title) + '</h2><div class="cv">' +
+    '<div class="panel"' + (sec.tab && !seenTabs.has(sec.tab) ? ' id="sec-' + (seenTabs.add(sec.tab), sec.tab) + '"' : '') + '><h2 class="panel__title">' + esc(sec.title) + '</h2><div class="cv">' +
     sec.items.map((it) => it.label
       ? '<h3 class="cv__label">' + esc(it.label) + '</h3>'
       : '<div class="cv__item"><div class="cv__head"><strong class="cv__title">' +
@@ -123,6 +125,11 @@
         (it.s ? '<div class="cv__sub">' + esc(it.s) + '</div>' : '') +
         (it.b ? '<ul class="cv__list">' + it.b.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '') + '</div>').join('') +
     '</div></div>').join('');
+
+  if (m.pubs.length || m.led.length) seenTabs.add('pubs');
+  const subnav = (m.sections || []).length
+    ? '<nav class="subnav" aria-label="On this page">' + Object.keys(TAB_LABELS).filter((k) => seenTabs.has(k)).map((k) => '<a href="#sec-' + k + '">' + TAB_LABELS[k] + '</a>').join('') + '</nav>'
+    : '';
 
   root.innerHTML =
     '<section class="profile-hero"><div class="container">' +
@@ -142,13 +149,14 @@
         '</div>' +
       '</article>' +
       (m.pubs.length || m.led.length ? '<div class="stats">' + stats.map(([n, l]) => '<div class="stat"><div class="stat__num">' + n + '</div><div class="stat__label">' + l + '</div></div>').join('') + '</div>' : '') +
+      subnav +
       '<div class="profile-layout">' +
         '<div>' +
-          ((m.bio || []).length ? '<div class="panel"><h2 class="panel__title">About</h2>' + m.bio.map((t) => '<p class="panel__text">' + esc(t) + '</p>').join('') + '</div>' : '') +
+          ((m.bio || []).length ? '<div class="panel" id="sec-about"><h2 class="panel__title">About</h2>' + m.bio.map((t) => '<p class="panel__text">' + esc(t) + '</p>').join('') + '</div>' : '') +
           sectionsHTML +
           (summary ? '<div class="panel"><h2 class="panel__title">Research contributions</h2><dl>' + summary + '</dl>' +
             '<a class="more-link" href="publications.html?member=' + encodeURIComponent(m.id) + '">Filter the publications list by ' + esc(m.name) + ' ' + NS.icon.arrowRight + '</a></div>' : '') +
-          pubsHTML +
+          (pubsHTML ? '<div id="sec-pubs"></div>' : '') + pubsHTML +
         '</div>' +
         '<aside class="aside">' + collabHTML + peersHTML + '</aside>' +
       '</div>' +
@@ -170,6 +178,7 @@
     window.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'instant' });
     t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash');
   }
+  NS.countUp(root);
   setTimeout(() => focusHash(false), 80);
   window.addEventListener('hashchange', () => focusHash(true));
 })();

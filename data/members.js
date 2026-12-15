@@ -55,11 +55,18 @@ window.NEURASEC_MEMBERS = [
       "His research covers AI and cybersecurity (intrusion detection, adversarially robust learning, CAN bus, UAV and IoT/IoMT security, phishing, malware and LLM jailbreak detection), NLP for low-resource languages, AI for healthcare, trustworthy and explainable AI, and computational intelligence for society, from disaster monitoring to generative AI in education. He reviews for journals including Expert Systems with Applications and Neural Networks and serves on programme committees such as IEEE SSCI 2027."
     ],
     sections: [
-      { title: 'Education', items: [
+      { title: 'Research Interests', tab: 'research', items: [
+        { t: 'AI & Cybersecurity', s: 'Intrusion detection, adversarial machine learning and robust learning, CAN bus security, autonomous vehicle and UAV security, IoT/IoMT security, phishing, malware and LLM jailbreak detection, AI-driven penetration testing' },
+        { t: 'Natural Language Processing', s: 'Low-resource languages (Urdu and Roman Urdu), transliteration, toxicity and fake-review detection, sentiment analysis, large language models, retrieval-augmented generation, multi-agent LLM systems' },
+        { t: 'AI for Healthcare', s: 'Medical image analysis, multimodal learning, skin lesion and lung disease classification, Alzheimer\'s disease detection, wearable sensing and sleep staging' },
+        { t: 'Trustworthy & Explainable AI', s: 'Explainable AI, model robustness, uncertainty and out-of-scope detection, leakage-aware evaluation, responsible AI' },
+        { t: 'Computational Intelligence for Society', s: 'Disaster monitoring (floods, wildfires), infoveillance, ageing-in-place technologies, generative AI in education, sports analytics' }
+      ] },
+      { title: 'Education', tab: 'career', items: [
         { t: 'Master of Science in Computer Science', s: 'University of Wah, Wah Cantt, Pakistan', d: '2022 – 2024' },
         { t: 'Bachelor of Computer Science (Specialization in Software Engineering)', s: 'COMSATS University Islamabad, Wah Campus, Pakistan', d: '2018 – 2022' }
       ] },
-      { title: 'Experience', items: [
+      { title: 'Experience', tab: 'career', items: [
         { t: 'Team Lead & Researcher', s: 'SYNTERA Research Group', u: 'https://syntera.au/', d: 'Oct 2026 – present' },
         { t: 'Instructor', s: 'Department of Computer Science, FAST-NUCES, CFD Campus, Pakistan', u: 'https://cfd.nu.edu.pk/faculty/hassan-ahmed/', d: 'Aug 2024 – present', b: [
           'Teaches and mentors undergraduate students',
@@ -71,7 +78,7 @@ window.NEURASEC_MEMBERS = [
           'Database management, analysis of network topologies and support for implementing network protocols',
           'Presented ongoing projects to technical and non-technical audiences'] }
       ] },
-      { title: 'Committees & Memberships', items: [
+      { title: 'Committees & Memberships', tab: 'career', items: [
         { t: 'National Computing Education Accreditation Council (NCEAC) Committee', s: 'FAST-NUCES, CFD Campus', d: 'Member' },
         { t: 'Course Folder Review Committee', s: 'FAST-NUCES, CFD Campus', d: 'Member' },
         { t: 'Organizing Committee and Technical Program Committee, ICIT 2024 and 2026', s: 'International Conference on IT and Industrial Technologies', d: 'Member' },
@@ -79,12 +86,7 @@ window.NEURASEC_MEMBERS = [
         { t: 'SYNTERA Research Group', s: 'Team Lead & Researcher', u: 'https://syntera.au/' },
         { t: 'NeuraSec Research Group', s: 'Founder & Lead Researcher', u: 'https://neurasec.github.io/NeuraSec/' }
       ] },
-      { title: 'Awards & Honours', items: [
-        { t: 'Outstanding Contribution Award (Prime Minister of Pakistan)', s: 'All Pakistan Minorities Heritage Photography Contest', d: '18 Apr 2023' },
-        { t: 'Naat competitions (winner, multiple times)', s: 'Inter-university and national competitions, including Pakistan National Arts Council (second position, 2023), YPDC UCP (winner, 2023), University of Wah and COMSATS Wah (2018 – 2024), FGEI (2013)' },
-        { t: 'Kalam-e-Iqbal and Milli Naghma competitions (winner)', s: 'COMSATS University Islamabad, Wah Campus (2018 – 2019) and FGEI national competition (2013)' }
-      ] },
-      { title: 'Academic Service', items: [
+      { title: 'Academic Service', tab: 'service', items: [
         { label: 'Journal reviewer' },
         { t: 'Expert Systems with Applications', s: 'Elsevier', u: 'https://www.sciencedirect.com/journal/expert-systems-with-applications', d: 'Dec 2026 – present' },
         { t: 'Biomedical Signal Processing and Control', s: 'Elsevier', u: 'https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control', d: 'Nov 2026 – present' },
@@ -105,7 +107,7 @@ window.NEURASEC_MEMBERS = [
         { t: '19th Asian Conference on Intelligent Information and Database Systems (ACIIDS 2027)', s: 'Bali, Indonesia', u: 'https://aciids.pwr.edu.pl/2027/', d: '5 – 7 Apr 2027' },
         { t: 'Futures 26: 2nd International Conference on AI in Education, Business & Society', s: 'Luxembourg School of Business, Luxembourg', u: 'https://futures.researchchair.org/', d: '13 – 14 Jul 2026' }
       ] },
-      { title: 'Conference Participation', items: [
+      { title: 'Conference Participation', tab: 'service', items: [
         { label: 'Presenter' },
         { t: 'Mediterranean Conference on Emerging Technologies and Systems (MCETS 2026)', s: 'Larnaca, Cyprus', u: 'https://mcets.org/', d: '29 – 30 Oct 2026' },
         { t: '2nd International Conference on Emerging Technologies in Electronics, Computing and Communication (ICETECC 2025)', s: 'Mehran University of Engineering & Technology, Jamshoro, Pakistan', u: 'https://icetecc.muet.edu.pk/index.php', d: '23 – 25 Apr 2025' },
@@ -114,7 +116,12 @@ window.NEURASEC_MEMBERS = [
         { t: "Leaders' Conference on AI in Education and Institutional Leadership", s: 'FAST-NUCES, CFD Campus, Pakistan', u: 'https://cfd.nu.edu.pk/highlights/', d: '25 – 26 Jun 2025' },
         { t: '8th Multi-Disciplinary Student Research International Conference', s: 'University of Wah, Wah Cantt, Pakistan', u: 'https://www.uow.edu.pk/oric/', d: '6 – 7 Dec 2023' }
       ] },
-      { title: 'Courses & Training', items: [
+      { title: 'Awards & Honours', tab: 'awards', items: [
+        { t: 'Outstanding Contribution Award (Prime Minister of Pakistan)', s: 'All Pakistan Minorities Heritage Photography Contest', d: '18 Apr 2023' },
+        { t: 'Naat competitions (winner, multiple times)', s: 'Inter-university and national competitions, including Pakistan National Arts Council (second position, 2023), YPDC UCP (winner, 2023), University of Wah and COMSATS Wah (2018 – 2024), FGEI (2013)' },
+        { t: 'Kalam-e-Iqbal and Milli Naghma competitions (winner)', s: 'COMSATS University Islamabad, Wah Campus (2018 – 2019) and FGEI national competition (2013)' }
+      ] },
+      { title: 'Courses & Training', tab: 'more', items: [
         { t: 'Industrial Automation and Programmable Logic Controllers (PLCs)', s: 'FAST-NUCES, CFD Campus', d: '2025' },
         { t: 'Problem-Based Learning in Outcome-Based Education (OBE)', s: 'FAST-NUCES, CFD Campus', d: '2024' },
         { t: 'Two-Day Teacher Training Workshop', s: 'FAST-NUCES, CFD Campus', d: '2024' },
@@ -123,10 +130,10 @@ window.NEURASEC_MEMBERS = [
         { t: 'Introduction to Cybersecurity', s: 'Cisco Networking Academy', d: '2022' },
         { t: 'Virtual Assistant, Search Engine Optimization, Data Analytics and Business Intelligence, E-Commerce Management', s: 'DigiSkills.pk', d: '2022' }
       ] },
-      { title: 'Language Proficiency', items: [
-        { t: 'PTE Academic (Pearson Test of English)', s: 'Overall 71 · Listening 73, Reading 74, Speaking 71, Writing 71', d: '22 Oct 2026' }
+      { title: 'Language Proficiency', tab: 'more', items: [
+        { t: 'PTE Academic (Pearson Test of English)', s: 'Overall 71 · Listening 73, Reading 74, Speaking 71, Writing 71' }
       ] },
-      { title: 'Volunteering & Activities', items: [
+      { title: 'Volunteering & Activities', tab: 'more', items: [
         { t: 'Blood Donation Volunteer', s: 'COMSATS University Islamabad, Wah Campus', d: 'Sep 2019 – Jun 2022', b: ['Organised blood donation camps with the Pakistan Red Crescent Society, drawing over 100 donors per camp'] },
         { t: 'Media Head, Computing Society', s: 'University of Wah', d: 'Oct 2023 – May 2024', b: ['Led event documentation and coverage and managed a team of photographers'] },
         { t: 'Photographer, Media & Mass Society', s: 'University of Wah', d: 'Oct 2022 – May 2024' },
