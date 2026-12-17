@@ -14,6 +14,9 @@ window.NEURASEC_SETTINGS = {
 };
 
 window.NEURASEC_NEWS = [
+  { date: '2026-12', tag: 'Publication',
+    text: 'Urdu to Roman Urdu transliteration using bi-directional LSTM and attention mechanisms published in ICCK Transactions on Advanced Computing and Systems',
+    publication: 'urdu-transliteration-2026' },
   { date: '2026-12', tag: 'Conference',
     text: 'From Personal Confidence to Public Concern: The Uneven Landscape of Generative AI Trust accepted for presentation at HCI International 2027 (AI-HCI), Berlin, Germany, 25–30 July 2027',
     publication: 'genai-trust-hci-2027' },

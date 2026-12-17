@@ -174,11 +174,13 @@ window.NEURASEC_PUBLICATIONS = [
     id: 'urdu-transliteration-2026',
     title: 'Urdu to Roman Urdu Transliteration Using Bi-Directional LSTM and Attention Mechanisms',
     authors: ['Hassan Ahmed', 'Abdullah Khan', 'Hassan Khan'],
-    year: 2026, type: 'journal', status: 'accepted',
+    year: 2026, type: 'journal', status: 'published',
     venue: 'ICCK Transactions on Advanced Computing and Systems',
-    details: 'Institute of Central Computation and Knowledge',
-    pdf: 'https://www.researchgate.net/publication/414490663_Urdu_to_Roman_Urdu_Transliteration_Using_Bi-Directional_LSTM_and_Attention_Mechanisms',
-    keywords: ['Urdu NLP', 'Transliteration', 'BiLSTM', 'Attention']
+    details: 'Vol. 2, No. 4, pp. 300–312 · Institute of Central Computation and Knowledge',
+    doi: '10.62762/TACS.2026.258241',
+    url: 'https://www.icck.org/article/abs/tacs.2026.258241',
+    abstract: 'Roman Urdu is the most common way to write Urdu on the internet today. However, it has no fixed spelling rules, which makes it very difficult for transliteration. This study focuses on the problem of automatically converting standard Urdu script into Roman Urdu. We specifically look at Urdu poetry, which uses complex and artistic language. We used a deep learning method called the "Sequence-to-Sequence" (Seq2Seq) model and employed an attention mechanism, which helps the model to focus on specific letters while transliterating. We evaluated three configurations of our model. The best version achieved a BLEU score of 0.6943 and a character error rate (CER) of 0.0997, corresponding to approximately 10% character-level error. The results show that our model works very well for this task. It successfully learned how to map Urdu sounds to Latin letters without needing complex manual rules.',
+    keywords: ['Natural Language Processing', 'Machine Transliteration', 'Urdu to Roman Urdu', 'Sequence-to-Sequence Models', 'Attention Mechanism', 'Bidirectional LSTM', 'Deep Learning']
   },
   {
     id: 'dyslexia-handwriting-2026',
