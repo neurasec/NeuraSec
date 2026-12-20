@@ -45,6 +45,7 @@ class Site:
         self.news = d.get('NEURASEC_NEWS', [])
         self.partners = d.get('NEURASEC_PARTNERS', [])
         self.tools = d.get('NEURASEC_TOOLS', [])
+        self.advice = d.get('NEURASEC_ADVICE', [])
         self.settings = d.get('NEURASEC_SETTINGS', {})
         members = d['NEURASEC_MEMBERS']
         pubs = d['NEURASEC_PUBLICATIONS']

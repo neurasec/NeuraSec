@@ -153,6 +153,9 @@ def main(online=False):
         for pid in n.get('publications', []) + ([n['publication']] if n.get('publication') else []):
             if pid not in S.pubs_by_id:
                 err('News item refers to an unknown publication: %s' % pid, 'data/site.js')
+    for a in S.advice:
+        if not a.get('url', '').startswith('https://'):
+            err('Advice link is not https: %s' % a.get('title'), 'data/site.js')
     used_logos = set()
     for p in S.partners:
         if p.get('logo'):

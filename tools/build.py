@@ -175,9 +175,13 @@ class Builder:
         return '<ul class="seo-list">' + ''.join(
             '<li><a href="%s"><strong>%s</strong></a> &mdash; %s</li>' % (esc(t['url']), esc(t['name']), esc(t['description'])) for t in self.S.tools) + '</ul>'
 
+    def advice_fallback(self):
+        return '<ul class="seo-list">' + ''.join(
+            '<li><a href="%s"><strong>%s</strong></a> &mdash; %s. %s</li>' % (esc(a['url']), esc(a['title']), esc(a['author']), esc(a['desc'])) for a in self.S.advice) + '</ul>'
+
     def static_nav(self):
         pages = [('index.html', 'Home'), ('research.html', 'Research'), ('publications.html', 'Publications'), ('people.html', 'People'),
-                 ('network.html', 'Global Reach'), ('news.html', 'News'), ('tools.html', 'Tools'), ('join.html', 'Join Us'), ('contact.html', 'Contact'),
+                 ('network.html', 'Global Reach'), ('news.html', 'News'), ('tools.html', 'Tools'), ('advice.html', 'Advice'), ('join.html', 'Join Us'), ('contact.html', 'Contact'),
                  ('privacy.html', 'Privacy')]
         return '<nav class="static-nav" aria-label="Site"><strong>NeuraSec</strong>' + ''.join(
             '<a href="%s">%s</a>' % (h, l) for h, l in pages) + '</nav>'
@@ -293,6 +297,7 @@ class Builder:
             s = self.fill(s, 'newsList', self.news_fallback())
         s = self.fill(s, 'partnerList', self.partners_fallback())
         s = self.fill(s, 'toolList', self.tools_fallback())
+        s = self.fill(s, 'adviceList', self.advice_fallback())
         # structured data
         ld = self.page_ld(name) if member is None else [self.person_ld(member)]
         if ld:
@@ -348,7 +353,7 @@ class Builder:
 
     # ── generated files ──
     def write_sitemap(self):
-        urls = ['', 'research.html', 'publications.html', 'people.html', 'network.html', 'news.html', 'tools.html', 'join.html', 'contact.html', 'privacy.html']
+        urls = ['', 'research.html', 'publications.html', 'people.html', 'network.html', 'news.html', 'tools.html', 'advice.html', 'join.html', 'contact.html', 'privacy.html']
         urls += [self.profile_href(m) for m in self.S.members]
         rows = ''.join('  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (self.url, u, self.today) for u in urls)
         open(os.path.join(self.out, 'sitemap.xml'), 'w', encoding='utf-8', newline=NL).write(

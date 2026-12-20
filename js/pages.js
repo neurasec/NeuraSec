@@ -457,6 +457,17 @@
     }).join('');
   }
 
+  if ($('#adviceList')) {
+    const cats = [...new Set((window.NEURASEC_ADVICE || []).map((a) => a.cat))];
+    $('#adviceList').innerHTML = cats.map((c) =>
+      '<h2 class="advice__cat">' + esc(c) + '</h2><div class="advice__grid">' +
+      window.NEURASEC_ADVICE.filter((a) => a.cat === c).map((a) =>
+        '<a class="advice__card reveal" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
+        '<span class="advice__title">' + esc(a.title) + '</span><span class="advice__by">' + esc(a.author) + '</span>' +
+        '<span class="advice__desc">' + esc(a.desc) + '</span>' +
+        '<span class="advice__go">Read ' + NS.icon.arrowRight + '</span></a>').join('') + '</div>').join('');
+  }
+
   /* ════════════ JOIN: tabs ════════════ */
 
   document.querySelectorAll('[role="tablist"]').forEach((list) => {

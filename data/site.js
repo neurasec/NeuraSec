@@ -95,3 +95,25 @@ window.NEURASEC_TOOLS = [
     authors: ['hassan-ahmed']
   }
 ];
+
+/* Advice page: curated reading. `cat` groups the cards; order here is the display order. */
+window.NEURASEC_ADVICE = [
+  { title: 'You and Your Research', author: 'Richard Hamming', cat: 'Research',
+    desc: 'A classic talk on why some scientists do important work and how to become one of them.',
+    url: 'https://www.cs.virginia.edu/~robins/YouAndYourResearch' },
+  { title: 'How to Read a Technical Paper', author: 'Jason Eisner', cat: 'Research',
+    desc: 'Practical advice on reading papers efficiently and critically.',
+    url: 'https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html' },
+  { title: 'How to Write a Great Research Paper', author: 'Simon Peyton Jones', cat: 'Writing & talks',
+    desc: 'Seven simple suggestions for writing papers that people want to read.',
+    url: 'https://simon.peytonjones.org/great-research-paper/' },
+  { title: 'How to Give a Great Research Talk', author: 'Simon Peyton Jones', cat: 'Writing & talks',
+    desc: 'How to plan, structure and deliver a research talk that the audience remembers.',
+    url: 'https://simon.peytonjones.org/great-research-talk/' },
+  { title: 'The Ph.D. Grind', author: 'Philip Guo', cat: 'The Ph.D. journey',
+    desc: 'A candid account of the main and side grinds of doctoral study.',
+    url: 'https://cacm.acm.org/blogcacm/the-ph-d-grind-main-grinds-and-side-grinds/' },
+  { title: 'The Illustrated Guide to a Ph.D.', author: 'Matt Might', cat: 'The Ph.D. journey',
+    desc: 'A short illustrated explanation of what a doctorate is and what it adds to human knowledge.',
+    url: 'https://matt.might.net/articles/phd-school-in-pictures/' }
+];

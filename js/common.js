@@ -505,6 +505,7 @@
     ['network', 'network.html', 'Global Reach'],
     ['news', 'news.html', 'News'],
     ['tools', 'tools.html', 'Tools'],
+    ['advice', 'advice.html', 'Advice'],
     ['join', 'join.html', 'Join Us'],
     ['contact', 'contact.html', 'Contact']
   ];
@@ -673,7 +674,7 @@
       };
       toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
       links.addEventListener('click', (e) => { if (e.target.closest('a') || e.target === links) setMenu(false); });
-      window.addEventListener('resize', () => { if (innerWidth > 1020 && links.classList.contains('open')) setMenu(false); });
+      window.addEventListener('resize', () => { if (innerWidth > 1120 && links.classList.contains('open')) setMenu(false); });
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && links.classList.contains('open')) setMenu(false); });
       document.getElementById('searchBtn').addEventListener('click', () => NS.openSearch());
     }
