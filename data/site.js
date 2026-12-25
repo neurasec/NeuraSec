@@ -15,6 +15,9 @@ window.NEURASEC_SETTINGS = {
 
 window.NEURASEC_NEWS = [
   { date: '2026-12', tag: 'Publication',
+    text: 'Securing UAV CAN bus: a dual-schema deep learning approach for volumetric and integrity intrusion detection published in ICCK Transactions on Advanced Computing and Systems (Vol. 2, No. 4)',
+    publication: 'uav-can-ids-2026' },
+  { date: '2026-12', tag: 'Publication',
     text: 'Urdu to Roman Urdu transliteration using bi-directional LSTM and attention mechanisms published in ICCK Transactions on Advanced Computing and Systems',
     publication: 'urdu-transliteration-2026' },
   { date: '2026-12', tag: 'Conference',

@@ -109,11 +109,12 @@ window.NEURASEC_PUBLICATIONS = [
     authors: ['Abdullah Khan', 'Hassan Ahmed', 'Maryam Javaid', 'Hassan Khan'],
     year: 2026, type: 'journal', status: 'published',
     venue: 'ICCK Transactions on Advanced Computing and Systems',
-    details: 'Vol. 2, No. 4, pp. 1–18 · Institute of Central Computation and Knowledge',
+    details: 'Vol. 2, No. 4, pp. 339–357 · Institute of Central Computation and Knowledge',
     doi: '10.62762/TACS.2026.747077',
+    url: 'https://www.icck.org/article/abs/tacs.2026.747077',
     pdf: 'https://www.researchgate.net/publication/414490581_Securing_UAV_CAN_Bus_A_Dual-Schema_Deep_Learning_Approach_for_Volumetric_and_Integrity_Intrusion_Detection',
-    abstract: 'UAV CAN buses lack encryption and authentication, making them vulnerable to intrusion attacks. We propose a schema-specific IDS that partitions detection into volumetric (DoS, Replay) and integrity (FDI, Evil Twin) subspaces, each served by a dedicated Bi-GRU model with stochastic feature augmentation. The system achieves 97.45% weighted accuracy on volumetric attacks and 99.97% detection rate on integrity attacks, significantly outperforming monolithic classifiers.',
-    keywords: ['UAV Security', 'CAN Bus', 'Bi-GRU', 'Intrusion Detection', 'Deep Learning']
+    abstract: 'Unmanned Aerial Vehicles (UAVs) are widely adopted in many fields and rely on the controller area network (CAN) for their internal communication. CAN inherently lacks encryption and authentication and is therefore vulnerable to many intrusion attacks. Rule-based and signature-based Intrusion Detection Systems (IDSs) struggle to capture novel attacks, while machine learning (ML)-based IDSs depend on hand-crafted features. Deep learning (DL)-based IDSs can learn temporal inter-dependencies in CAN traffic, but existing approaches struggle with multi-class classification in high-volume traffic. To address these limitations, this study proposes a schema-specific IDS, which partitions the detection problem into operational subspaces that share an attack mechanism, so that a dedicated model can be optimized for the statistical characteristics of each subspace. Two schemas are defined: one for volumetric intrusions (DoS, Replay) and one for integrity violations (FDI, Evil Twin). Both schemas include a Benign class so that legitimate frames reaching either model are correctly identified. The core of the approach is a Bidirectional Gated Recurrent Unit (Bi-GRU) architecture, complemented by a stochastic feature augmentation strategy that mitigates overfitting and improves robustness. The proposed model achieved weighted accuracies of 97.45% for volumetric attacks and 99.97% for integrity attacks, outperforming a monolithic Bi-GRU baseline (94.20%). These results underscore the potential of schema-specific DL models for safeguarding next-generation UAVs.',
+    keywords: ['UAV Security', 'CAN Bus', 'Bi-GRU', 'Intrusion Detection', 'Deep Learning', 'Network Security']
   },
   {
     id: 'selm-ctr-2026',
