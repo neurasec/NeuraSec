@@ -127,8 +127,10 @@
     '</div></div>').join('');
 
   if (m.pubs.length || m.led.length) seenTabs.add('pubs');
+  // Full path on purpose: the built profile pages have <base href="../">, so a bare "#..." would open the home page
+  const here = location.pathname + location.search;
   const subnav = (m.sections || []).length
-    ? '<nav class="subnav" aria-label="On this page">' + Object.keys(TAB_LABELS).filter((k) => seenTabs.has(k)).map((k) => '<a href="#sec-' + k + '">' + TAB_LABELS[k] + '</a>').join('') + '</nav>'
+    ? '<nav class="subnav" aria-label="On this page">' + Object.keys(TAB_LABELS).filter((k) => seenTabs.has(k)).map((k) => '<a href="' + esc(here) + '#sec-' + k + '">' + TAB_LABELS[k] + '</a>').join('') + '</nav>'
     : '';
 
   root.innerHTML =
@@ -178,6 +180,33 @@
     window.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'instant' });
     t.classList.remove('flash'); void t.offsetWidth; t.classList.add('flash');
   }
+  // Section menu: mark the section being read and keep its button in view on small screens
+  const nav = root.querySelector('.subnav');
+  if (nav) {
+    const tabs = Array.from(nav.querySelectorAll('a')).map((a) => ({ a, sec: document.getElementById(a.hash.slice(1)) })).filter((t) => t.sec);
+    let current = null, queued = false;
+    const mark = () => {
+      queued = false;
+      const line = nav.getBoundingClientRect().bottom + 40;
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let on = tabs[0];
+      tabs.forEach((t) => { if (t.sec.getBoundingClientRect().top <= line) on = t; });
+      if (atEnd) on = tabs[tabs.length - 1];
+      if (!on || on === current) return;
+      if (current) current.a.removeAttribute('aria-current');
+      current = on;
+      on.a.setAttribute('aria-current', 'location');
+      nav.scrollTo({ left: on.a.offsetLeft - (nav.clientWidth - on.a.offsetWidth) / 2 });
+    };
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(mark); } };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    mark();
+    // The page is drawn by script, so open links such as ...#sec-awards here
+    const target = tabs.find((t) => t.a.hash === location.hash);
+    if (target) setTimeout(() => target.sec.scrollIntoView({ behavior: 'instant' }), 80);
+  }
+
   NS.countUp(root);
   setTimeout(() => focusHash(false), 80);
   window.addEventListener('hashchange', () => focusHash(true));
